@@ -1,0 +1,387 @@
+/* =========================
+   MAIN DASHBOARD
+   ========================= */
+
+.dashboard-root {
+    -fx-background-color: #f4f7fb;
+}
+
+/* =========================
+   MENU BAR
+   ========================= */
+
+.menu-bar {
+    -fx-background-color: #1f2937;
+    -fx-padding: 8px 15px;
+}
+
+.menu-bar .label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}
+
+.menu:hover {
+    -fx-background-color: #374151;
+}
+
+/* =========================
+   MENU DROPDOWN FIX
+   ========================= */
+
+.context-menu {
+    -fx-background-color: white;
+    -fx-border-color: #d1d5db;
+    -fx-border-width: 1px;
+    -fx-padding: 5px;
+}
+
+.menu-item {
+    -fx-background-color: white;
+    -fx-padding: 8px 20px;
+}
+
+.menu-item .label {
+    -fx-text-fill: #1f2937;
+    -fx-font-size: 14px;
+}
+
+.menu-item:hover {
+    -fx-background-color: #e8eef7;
+}
+
+.menu-item:hover .label {
+    -fx-text-fill: #111827;
+}
+
+/* =========================
+   TITLE
+   ========================= */
+
+.title {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #172033;
+}
+
+.subtitle {
+    -fx-font-size: 16px;
+    -fx-text-fill: #667085;
+}
+
+/* =========================
+   SUMMARY CARDS
+   ========================= */
+
+.summary-card {
+    -fx-background-color: white;
+    -fx-border-color: #d9e0ea;
+    -fx-border-width: 1px;
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+
+    -fx-pref-width: 235px;
+    -fx-pref-height: 145px;
+
+    -fx-padding: 22px;
+}
+
+.summary-card:hover {
+    -fx-border-color: #9aa8bb;
+}
+
+/* =========================
+   CARD TEXT
+   ========================= */
+
+.card-heading {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #667085;
+}
+
+.card-value {
+    -fx-font-size: 27px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #172033;
+}
+
+/* =========================
+   PRIMARY BUTTON
+   ========================= */
+
+.primary-button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+
+    -fx-pref-width: 180px;
+    -fx-pref-height: 45px;
+
+    -fx-background-radius: 8px;
+}
+
+.primary-button:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+/* =========================
+   SECONDARY BUTTON
+   ========================= */
+
+.secondary-button {
+    -fx-background-color: white;
+    -fx-text-fill: #1f2937;
+
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+
+    -fx-pref-width: 180px;
+    -fx-pref-height: 45px;
+
+    -fx-border-color: #cbd5e1;
+    -fx-border-width: 1px;
+
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #eef2f7;
+}
+
+/* =========================
+   GENERAL BUTTON
+   ========================= */
+
+.button {
+    -fx-cursor: hand;
+}
+
+/* =========================
+   ADD EXPENSE CONTROLS
+   ========================= */
+
+.date-picker {
+    -fx-pref-width: 180px;
+}
+
+.text-field {
+    -fx-pref-height: 35px;
+}
+
+.combo-box {
+    -fx-pref-width: 180px;
+    -fx-pref-height: 35px;
+}
+
+/* =========================
+   REPORTS
+   ========================= */
+
+.label {
+    -fx-font-size: 14px;
+}
+/* =========================
+   ADD EXPENSE FORM
+   ========================= */
+
+.form-root {
+    -fx-background-color: #f4f7fb;
+}
+
+.form-card {
+    -fx-background-color: white;
+
+    -fx-background-radius: 15px;
+    -fx-border-radius: 15px;
+
+    -fx-border-color: #d9e0ea;
+    -fx-border-width: 1px;
+
+    -fx-padding: 35px;
+}
+
+.form-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #172033;
+}
+
+.form-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #667085;
+}
+
+.form-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #344054;
+}
+
+.form-card .text-field {
+    -fx-pref-width: 260px;
+    -fx-pref-height: 40px;
+
+    -fx-background-color: #ffffff;
+
+    -fx-border-color: #cbd5e1;
+    -fx-border-width: 1px;
+
+    -fx-background-radius: 7px;
+    -fx-border-radius: 7px;
+
+    -fx-padding: 8px 12px;
+
+    -fx-font-size: 14px;
+}
+
+.form-card .combo-box {
+    -fx-pref-width: 260px;
+    -fx-pref-height: 40px;
+
+    -fx-background-color: white;
+
+    -fx-border-color: #cbd5e1;
+    -fx-border-width: 1px;
+
+    -fx-background-radius: 7px;
+    -fx-border-radius: 7px;
+}
+
+.form-card .date-picker {
+    -fx-pref-width: 260px;
+    -fx-pref-height: 40px;
+}
+
+.form-card .primary-button {
+    -fx-pref-width: 160px;
+    -fx-pref-height: 42px;
+}
+
+.form-card .secondary-button {
+    -fx-pref-width: 120px;
+    -fx-pref-height: 42px;
+}
+/* =========================
+   VIEW EXPENSES
+   ========================= */
+
+.search-field {
+    -fx-pref-width: 300px;
+    -fx-pref-height: 40px;
+
+    -fx-background-color: white;
+
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 7px;
+    -fx-background-radius: 7px;
+
+    -fx-padding: 8px 12px;
+
+    -fx-font-size: 14px;
+}
+
+.filter-box {
+    -fx-pref-width: 190px;
+    -fx-pref-height: 40px;
+}
+
+.table-view {
+    -fx-background-color: white;
+
+    -fx-border-color: #d9e0ea;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.table-view .column-header {
+    -fx-background-color: #1f2937;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-cell {
+    -fx-padding: 10px;
+    -fx-font-size: 13px;
+}
+
+.delete-button {
+    -fx-background-color: #dc2626;
+    -fx-text-fill: white;
+
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+
+    -fx-pref-width: 100px;
+    -fx-pref-height: 42px;
+
+    -fx-background-radius: 8px;
+}
+
+.delete-button:hover {
+    -fx-background-color: #b91c1c;
+}
+/* =========================
+   REPORTS
+   ========================= */
+
+.report-card {
+    -fx-background-color: white;
+    -fx-border-color: #d9e0ea;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+
+    -fx-pref-width: 350px;
+    -fx-padding: 22px;
+}
+
+.report-card .label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #667085;
+}
+
+.report-value {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #172033;
+}
+
+.report-value-small {
+    -fx-font-size: 14px;
+    -fx-text-fill: #667085;
+}
+
+.report-section-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #172033;
+}
+
+.text-area {
+    -fx-font-size: 14px;
+    -fx-border-color: #d9e0ea;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+}
+/* =========================
+   CATEGORY CHART
+   ========================= */
+
+.chart {
+    -fx-padding: 10px;
+}
+
+.chart-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #172033;
+}
+
+.chart-legend {
+    -fx-background-color: transparent;
+}
