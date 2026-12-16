@@ -65,7 +65,7 @@ Make sure you have installed:
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   https://github.com/harithrak25cs-a11y/Expense_Tracer.git
    ```
 
 2. Open the project in your preferred Java IDE.
